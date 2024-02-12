@@ -7,19 +7,30 @@
 - Password must be longer than 8 characters with one number and one special character
 - User must have a @maine.edu email domain during registration
 - User must verify before being able to login (Randoms should not be able to create a user account as impersonator and have access)
-- Verify token expires after 14 days and the user will have to go through this process again
 
 ```mermaid
 sequenceDiagram
     User->>Front End: Fill out register
     Front End->>Back End: Creates new user
     Back End->>User: Sends email to verify account with verification token
-    Back End->>Front End: Returns token
+    Back End->>Front End: Success
     Front End->>User: Directs user to login page
     User->>Front End: Opens email to verify account
     Front End->>Back End: Send verification
     Back End->>Front End: Success
     Front End->>User: Redirect to login page with verified success
+```
+
+### User Register Through Google
+
+- Google account handles verification of email as the user logs in with user
+
+```mermaid
+sequenceDiagram
+    User->>Front End: Fill out Google signin
+    Front End->>Back End: Creates new user
+    Back End->>Front End: Returns token
+    Front End->>User: Directs user to main page
 ```
 
 ### User Login
@@ -37,7 +48,6 @@ sequenceDiagram
 ### User Forgot Password
 
 - User must be verified
-- The password reset token expires in 15 minutes
 
 ```mermaid
 sequenceDiagram
