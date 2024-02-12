@@ -6,7 +6,6 @@
 
 - Password must be longer than 8 characters with one number and one special character
 - User must have a @maine.edu email domain during registration
-- User must verify before being able to login (Randoms should not be able to create a user account as impersonator and have access)
 
 ```mermaid
 sequenceDiagram
@@ -14,11 +13,11 @@ sequenceDiagram
     Front End->>Back End: Creates new user
     Back End->>User: Sends email to verify account with verification token
     Back End->>Front End: Success
-    Front End->>User: Directs user to login page
+    Front End->>User: Directs user to waiting for verification
     User->>Front End: Opens email to verify account
     Front End->>Back End: Send verification
     Back End->>Front End: Success
-    Front End->>User: Redirect to login page with verified success
+    Front End->>User: Detect verification and redirect user to main page
 ```
 
 ### User Register Through Google
