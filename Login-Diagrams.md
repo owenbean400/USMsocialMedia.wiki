@@ -7,6 +7,7 @@
 - Password must be longer than 8 characters with one number and one special character
 - User must have a @maine.edu email domain during registration
 - User must verify before being able to login (Randoms should not be able to create a user account as impersonator and have access)
+- Verify token expires after 14 days and the user will have to go through this process again
 
 ```mermaid
 sequenceDiagram
@@ -36,6 +37,7 @@ sequenceDiagram
 ### User Forgot Password
 
 - User must be verified
+- The password reset token expires in 15 minutes
 
 ```mermaid
 sequenceDiagram
