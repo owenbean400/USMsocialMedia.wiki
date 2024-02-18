@@ -1,1 +1,4 @@
-Welcome to the USMsocialMedia wiki!
+USM Social Media Documentation
+
+[Login](login)
+[Posts](posts)
