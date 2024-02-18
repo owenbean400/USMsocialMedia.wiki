@@ -1,4 +1,5 @@
 USM Social Media Documentation
 
-[Login](login)
-[Posts](posts)
+[Login](Login Diagrams)
+
+[Posts](Posts Diagram)
